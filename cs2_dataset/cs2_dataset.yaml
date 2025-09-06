@@ -1,0 +1,7 @@
+path: cs2_dataset
+train: images/train_balanced
+val: images/val_balanced
+
+names:
+  0: CT
+  1: T

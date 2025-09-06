@@ -1,0 +1,19 @@
+[project]
+name = "cs-object-detection"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "dxcam>=0.0.5",
+    "opencv-python>=4.12.0.88",
+    "pandas>=2.3.2",
+    "pygetwindow>=0.0.9",
+    "pywin32>=311",
+    "torch>=2.8.0",
+    "torchaudio>=2.8.0",
+    "torchvision>=0.23.0",
+    "ultralytics>=8.3.194",
+]
+
+required-environments = ["win_amd64"]
